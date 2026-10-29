@@ -1,5 +1,5 @@
-import {parkingSummary,parkingFilters} from './workspace-controls.js?v=20261030-clean-icons';
-import {infrastructureScene} from './infrastructure-scenes.js?v=20261030-clean-icons';
+import {parkingSummary,parkingFilters} from './workspace-controls.js?v=20261030-noor-city';
+import {infrastructureScene} from './infrastructure-scenes.js?v=20261030-noor-city';
 let selectedWaste='Residential';
 const categories=[{name:'Residential',bins:[60,64,44],fill:58,collections:24,tonnes:5.2,stops:18,done:13,composition:[25,55,20],color:'#45d7ed',icon:'⌂'},{name:'Commercial',bins:[20,24,12],fill:81,collections:9,tonnes:3.1,stops:10,done:7,composition:[48,24,28],color:'#49e5b5',icon:'▥'},{name:'Public',bins:[12,12,8],fill:56,collections:5,tonnes:1.4,stops:8,done:6,composition:[35,20,45],color:'#edc77a',icon:''}];
 const encode=(title,value,description)=>encodeURIComponent(JSON.stringify({title,value,description}));

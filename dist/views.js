@@ -1,9 +1,9 @@
-import {parkingSummary,parkingFilters} from './workspace-controls.js?v=20261030-clean-icons';
-import {wasteBottom} from './waste-bottom.js?v=20261030-clean-icons';
-import {cctvView} from './cctv.js?v=20261030-clean-icons';
-import {infrastructureScene} from './infrastructure-scenes.js?v=20261030-clean-icons';
-import {wasteScene} from './waste-scene.js?v=20261030-clean-icons';
-import {lightingScene} from './lighting-scene.js?v=20261030-clean-icons';
+import {parkingSummary,parkingFilters} from './workspace-controls.js?v=20261030-noor-city';
+import {wasteBottom} from './waste-bottom.js?v=20261030-noor-city';
+import {cctvView} from './cctv.js?v=20261030-noor-city';
+import {infrastructureScene} from './infrastructure-scenes.js?v=20261030-noor-city';
+import {wasteScene} from './waste-scene.js?v=20261030-noor-city';
+import {lightingScene} from './lighting-scene.js?v=20261030-noor-city';
 // System-specific presentation layer. All values are simulated and use the shared adapter snapshot.
 const colors=['#31c9ed','#d8b56d','#3ce1a0','#aa98ff'];
 const note='<div class="status-line">SIMULATED · Illustrative operational data</div>';
